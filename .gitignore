@@ -1,0 +1,43 @@
+﻿# STM32 / Keil MDK-ARM build outputs
+*.o
+*.obj
+*.axf
+*.crf
+*.d
+*.dep
+*.lnp
+*.lst
+*.map
+*.hex
+*.htm
+*.build_log.htm
+*.sct
+*.dbgconf
+*.iex
+*.tgz
+*.uvguix.*
+*.scvd
+
+# Keil project user settings
+*.uvoptx
+
+# STM32CubeIDE
+Debug/
+.settings/
+*.elf
+*.list
+*.make
+*.mk
+
+# JLink / debugger
+JLinkLog.txt
+JLinkSettings.ini
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
